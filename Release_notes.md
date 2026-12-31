@@ -1,45 +1,12 @@
 ﻿<div dir="rtl">
 
-<a href="https://apps.microsoft.com/detail/9mv6pmz23m2k?hl=fa-IR&amp;gl=US">
-	<img
-	  src="https://github.com/HeartRefine/SM_IEM/blob/main/microsoft-light-logo.png"
-	  alt="Microsoft Logo"
-	  width="140"
-	/>
-</a>
-
-## - [نصبِ نسخه‌ی ویندوزی ازطریقِ فروشگاهِ مایکروسافت](https://apps.microsoft.com/detail/9mv6pmz23m2k?hl=fa-IR&gl=US)
-
-<a href="https://cafebazaar.ir/app/?id=com.sm.iem&ref=share">
-<img
-  src="https://assets.pishkhan.cafebazaar.ir/assets/icons/bazaar.svg"
-  alt="Cafe Bazaar Logo"
-  width="60"
-/>
-</a>
-
-## - [نصبِ نسخه‌ی اندرویدی ازطریقِ فروشگاهِ کافه‌بازار](https://cafebazaar.ir/app/?id=com.sm.iem&ref=share)
-
-<a href="https://myket.ir/app/com.sm.iem">
-	<img
-	  src="https://developer.myket.ir/fa/assets/logo/logo.svg"
-	  alt="Myket Logo"
-	  width="70"
-	/>
-</a>
-
-## - [نصبِ نسخه‌ی اندرویدی ازطریقِ فروشگاهِ مایکت](https://myket.ir/app/com.sm.iem)
-
-<a href="https://github.com/HeartRefine/SM_IEM/releases">
-	<img
-	  src="https://avatars.githubusercontent.com/u/93784371?s=32&v=4"
-	  alt="GitHub Logo"
-	  width="60"
-	/>
-</a>
-
-## - [نصبِ نسخه‌ی اندرویدی ازطریقِ GitHub](https://github.com/HeartRefine/SM_IEM/releases)
----
-## - [توضیحات بیشتر](https://github.com/HeartRefine/SM_IEM/blob/main/README.md)
+| | |
+| :---: | ---: |
+| <a href="https://apps.microsoft.com/detail/9mv6pmz23m2k?hl=fa-IR&amp;gl=US"><img src="https://apps.microsoft.com/assets/icons/microsoft-logo-light-1.png" alt="Microsoft Logo" width="140" /></a> | **[نصبِ نسخه‌ی ویندوزی ازطریقِ فروشگاهِ مایکروسافت](https://apps.microsoft.com/detail/9mv6pmz23m2k?hl=fa-IR&amp;gl=US)** |
+| <a href="https://cafebazaar.ir/app/?id=com.sm.iem&ref=share"><img src="https://assets.pishkhan.cafebazaar.ir/assets/icons/bazaar.svg" alt="Cafe Bazaar Logo" width="60" /></a> | **[نصبِ نسخه‌ی اندرویدی ازطریقِ فروشگاهِ کافه‌بازار](https://cafebazaar.ir/app/?id=com.sm.iem&ref=share)** |
+| <a href="https://myket.ir/app/com.sm.iem"><img src="https://developer.myket.ir/fa/assets/logo/logo.svg" alt="Myket Logo" width="70" /></a> | **[نصبِ نسخه‌ی اندرویدی ازطریقِ فروشگاهِ مایکت](https://myket.ir/app/com.sm.iem)** |
+| <a href="https://github.com/HeartRefine/SM_IEM/releases"><img src="https://avatars.githubusercontent.com/u/93784371?s=32&v=4" alt="GitHub Logo" width="60" /></a> | **[نصبِ نسخه‌ی اندرویدی ازطریقِ GitHub](https://github.com/HeartRefine/SM_IEM/releases)** |
+| ---------- | ---------------------------------------------------- |
+| <a href="https://github.com/HeartRefine/SM_IEM/blob/main/README.md"><img src="https://store-images.s-microsoft.com/image/apps.37149.13794352022266662.12cb7a1b-30a3-47ed-af33-f9e94be160d2.81183d76-b5f1-40ab-b2b7-a5b5d824fa46?h=102" alt="GitHub Logo" width="60" /></a> | **[توضیحات بیشتر](https://github.com/HeartRefine/SM_IEM/blob/main/README.md)** |
 
 </div>
