@@ -6,7 +6,7 @@
 
 **پدیدآورنده:** ساعد مدرّسی (Saed Modarresi)  
 **فنّاوری:** &#x200E;.NET 11 MAUI (C#)&#x200E;  
-**شماره‌ی نوشتار:** (21) 2.174.1.0
+**شماره‌ی نوشتار:** 2.178.17.0
 
 ## معرّفی نرم‌افزار:
 
@@ -36,9 +36,17 @@
 
 > **توجّه:** چنانچه کامپیوتر/موبایل، بخاطر استفاده از ابزاری همچون VPN، به‌درستی به سایتِ رسمی [شرکت فنّاوری بورس تهران](https://www.tsetmc.com) متّصل‌نشود، دریافتِ داده‌ها، با مشکل مواجه‌می‌شود.
 
+### **نوشتار ۱۷۸**
+- سرعت واکشیِ اطّلاعات، افزایش‌یافت.
+- با سیستم‌عامل، سلزاری بیشتری ایجادشد.
+
+### **نوشتار ۱۷۴**
+- راهنمای کاربری، کامل‌تر گردید.
+- ایرادهای کوچک، برطرف‌شدند.
+
 ### **نوشتار ۱۷۲**
 - معیار ۴۴ اضافه‌شد.
-- درصدهای موفّقیّت در واکشی اطّلاعات از سایت‌های رسمی، افزوده‌شد
+- درصدهای موفّقیّت در واکشی اطّلاعات از سایت‌های رسمی، افزوده‌شد.
 - ایرادهای گزارش‌شده، برطرف‌شدند.
 
 ### **نوشتار ۱۷۱**
@@ -84,15 +92,13 @@ This software requires full internet access—via the network connected to the h
 
 ## انتشار در فروشگاه‌ها
 
-نسخه‌ی ویندوزیِ متناظر با نسخه‌ی اندرویدی، در **Microsoft Store** منتشرشده‌است:
+[نصبِ نسخه‌ی ویندوزی ازطریقِ فروشگاهِ مایکروسافت  ](https://apps.microsoft.com/detail/9mv6pmz23m2k?hl=fa-IR&gl=US)<a href="https://apps.microsoft.com/detail/9mv6pmz23m2k?hl=fa-IR&gl=US" title="دریافت SM_IEM از Microsoft Store"><img src="https://apps.microsoft.com/assets/icons/microsoft-logo-light-1.png" width="70" alt="Microsoft Logo"></a>
 
-[نصبِ نسخه‌ی ویندوزی ازطریقِ فروشگاهِ مایکروسافت](https://apps.microsoft.com/detail/9mv6pmz23m2k?hl=fa-IR&gl=US)
+[نصبِ نسخه‌ی اندرویدی ازطریقِ فروشگاهِ کافه‌بازار  ](https://cafebazaar.ir/app/?id=com.sm.iem&ref=share)<a href="https://cafebazaar.ir/app/?id=com.sm.iem&ref=share" title="دریافت SM_IEM از فروشگاه کافه‌بازار"><img src="https://cafebazaar.ir/brand/website-logo.svg" width="40" alt="Cafe Bazaar Logo"></a>
 
-[نصبِ نسخه‌ی اندرویدی ازطریقِ فروشگاهِ کافه‌بازار](https://cafebazaar.ir/app/?id=com.sm.iem&ref=share)
+[نصبِ نسخه‌ی اندرویدی ازطریقِ فروشگاهِ مایکِت  ](https://myket.ir/app/com.sm.iem)<a href="https://myket.ir/app/com.sm.iem" title="دریافت SM_IEM از فروشگاه مایکِت"><img src="https://myket.ir/core/images/logo/favicon/android-icon-192x192.png" width="20" alt="Myket Logo"></a>
 
-[نصبِ نسخه‌ی اندرویدی ازطریقِ فروشگاهِ مایکت](https://myket.ir/app/com.sm.iem)
-
-[نصبِ نسخه‌ی اندرویدی ازطریقِ GitHub](https://github.com/HeartRefine/SM_IEM/releases)
+[نصبِ نسخه‌ی اندرویدی ازطریقِ GitHub  ](https://github.com/HeartRefine/SM_IEM/releases)<a href="https://github.com/HeartRefine/SM_IEM/releases" title="دریافت SM_IEM از مخزنِ GitHub"><img src="https://avatars.githubusercontent.com/u/93784371?s=32&v=4" width="20" alt="GitHub Logo"></a>
 
 امیداست در آینده، امکان عرضه‌ی نسخه‌ی ویندوزی در فروشگاه‌های بیشتری، فراهم‌بشود.
 
