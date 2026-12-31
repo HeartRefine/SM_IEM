@@ -2,7 +2,7 @@
 
 <a href="https://apps.microsoft.com/detail/9mv6pmz23m2k?hl=fa-IR&amp;gl=US">
 	<img
-	  src="https://github.com/HeartRefine/SM_IEM/microsoft-logo.png"
+	  src="https://github.com/HeartRefine/SM_IEM/microsoft-light-logo.png"
 	  alt="Microsoft Logo"
 	  width="140"
 	/>
