@@ -1,5 +1,9 @@
 ﻿<div dir="rtl">
 
+### نکته‌ی مهمّ، پس‌از به‌روزرسانی:
+
+توصیّه‌می‌شود بخش‌های **«پیکربندی»** و **«وزن‌گذاری»** بازنشانی شوند. راه دیگر، نابودسازی و ایجاد مجدّدِ پایگاه‌داده، ازطریق بخشِ «پیکربندی» است.
+
 | | |
 | :---: | ---: |
 | <a href="https://apps.microsoft.com/detail/9mv6pmz23m2k?hl=fa-IR&amp;gl=US"><img src="https://apps.microsoft.com/assets/icons/microsoft-logo-light-1.png" alt="Microsoft Logo" width="130" /></a> | **[نصبِ نسخه‌ی ویندوزی ازطریقِ فروشگاهِ مایکروسافت](https://apps.microsoft.com/detail/9mv6pmz23m2k?hl=fa-IR&amp;gl=US)** |
